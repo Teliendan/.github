@@ -19,7 +19,7 @@ All four are test versions: try them, and tell me what breaks.
 **Starstone**: A glowing power network that works beside redstone: cables for floors, walls and ceilings, generators, lamps, and adapters to and from redstone.\
 [Project page & download](https://teliendan.com/mods/starstone/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_starstone)
 
-**Grenade**: A throwable grenade that damages creatures but leaves your blocks alone.\
+**Grenade**: A throwable grenade that hurts creatures and leaves your blocks alone, unless a world setting lets it break them.\
 [Project page & download](https://teliendan.com/mods/grenade/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_grenade)
 
 ## Say hello
