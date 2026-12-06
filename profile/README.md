@@ -8,7 +8,7 @@ Right now that means add-ons for Minecraft Bedrock. My first original games are 
 
 ## Add-ons for Minecraft Bedrock
 
-All four are test versions: try them, and tell me what breaks.
+All five are test versions: try them, and tell me what breaks.
 
 **Lothlórien**: Towering Mallorn woodland, wildlife, elven villages and a forest that remembers how you treat it.\
 [Project page & download](https://teliendan.com/mods/lothlorien/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_lothlorien)
@@ -16,11 +16,14 @@ All four are test versions: try them, and tell me what breaks.
 **Vending Machines**: Craftable machines that trade like villagers and the wandering trader, or sell shulker boxes and mob loot. No trading hall needed.\
 [Project page & download](https://teliendan.com/mods/vending/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_vending)
 
-**Starstone**: A glowing power network that works beside redstone: cables for floors, walls and ceilings, generators, lamps, and adapters to and from redstone.\
+**Starstone**: A glowing power network that works beside redstone, with cables for floors, walls and ceilings, and traps, force fields, holograms and neon letters to power.\
 [Project page & download](https://teliendan.com/mods/starstone/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_starstone)
 
-**Grenade**: A throwable grenade that hurts creatures and leaves your blocks alone, unless a world setting lets it break them.\
-[Project page & download](https://teliendan.com/mods/grenade/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_grenade)
+**Overkill Weapon Pack**: A grenade, a flamethrower and a chainsaw, with the Fuel Can that keeps them running.\
+[Project page & download](https://teliendan.com/mods/overkill-weapons/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_overkill_weapons)
+
+**Glowing Torchflower**: Torchflowers glow as bright as a torch. Otherwise the flower stays close to vanilla.\
+[Project page & download](https://teliendan.com/mods/glowing-torchflower/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=bio) · [Source](https://github.com/Teliendan/mc_be_glowing_torchflower)
 
 ## Say hello
 
